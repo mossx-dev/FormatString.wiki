@@ -1,5 +1,5 @@
 # Windows
-In Windows va_lists are stored as a char** where each pointer points to a group of eight characters who together create a pointer to the argument. <br>
+In Windows va_lists are relatively simple. They're stored as a char** where each pointer points to a group of eight characters who together create a pointer to the argument. <br>
 For Example the visual studio implementation of va_arg is:
 ```
 (*(t*)((ap += sizeof(__int64)) - sizeof(__int64)))
