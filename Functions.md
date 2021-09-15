@@ -12,7 +12,7 @@ num_of_non_floats is the amount of non-floating argument already retrieved. For 
 ## Double or Long Detection
 
 ### Fundamenals
-64-bit Doubles are stored with 1 bit for sign and 10 bits for an exponent. The rest of the bits 53 bits are Mantissa.
+64-bit Doubles are stored with 1 bit for sign and 10 bits for an exponent. The rest of the bits 53 bits are Mantissa.<br>
 see also: How va_lists work
 
 ## Method
