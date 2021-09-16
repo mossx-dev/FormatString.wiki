@@ -29,6 +29,7 @@ Nearly all doubles contain at least one exponent bit thus if we can detect the f
 ### Why is this necessary
 va_lists store only the data of the argument pass not its type which is why printf and similar functions require the type to be specified. So, to remove this requirement from our function we must detect 
 
+<br> <br>
 # va_get_char
 
 ## Description
@@ -53,6 +54,7 @@ num_float_args is needed for linux compatibility
 When C creates a va_list with character it sets the next bytes to null. Using this we can check the next byte after the char to be checked. If the byte is zero then the argument is either a character or a string of length one which for our purposes is equivalent. 
 
 
+<br> <br>
 # vformats
 
 ## Description 
@@ -84,6 +86,7 @@ The next step is to run through the arrays of curly sets to get all the value th
 The final step is to run through the format string replacing all the curly sets with their previously fetched information
 
 
+<br> <br>
 # formats 
 formats is a wrapper function for vformats which takes variadic arguments instead of a va_list. <br>
 
