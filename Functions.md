@@ -88,7 +88,8 @@ The final step is to run through the format string replacing all the curly sets 
 
 <br> <br>
 # formats 
-formats is a wrapper function for vformats which takes variadic arguments instead of a va_list. <br>
+## Description
+Formats the given string and places it into the _BufferPtr argument. Uses variadic arguments and passes them to vformats. (Wraps vformats) <br>
 
 ## Syntax
 ```
@@ -97,9 +98,10 @@ _BufferPtr is a pointer to a char* of any size.
 _Format is the string that will be used as a the format.
 ... is the variadic arguments that will be passed to vformats
 ```
-
+<br> <br>
 # vfprint_f 
-vfprint_f like the build in vfprintf function but using the vformats function to format the string.  <br>
+## Description
+Formats the given string with the vformats function then write it to the given file. (Wraps vformats) <br>
 
 ## Syntax
 ```
@@ -108,4 +110,17 @@ _Stream is file that the output string will be placed into. (Typically stdout)
 _Format is the string that will be used as a the format.
 args is the variadic arguments that will be passed to vformats
 ```
+<br> <br>
 
+
+# print_f
+## Description
+Formats the given string with the vformats function then write it to the stdout file. (Wraps vfprint_f) <br>
+
+## Syntax
+```
+void vfprint_f(char* _Format, va_list args)
+_Format is the string that will be used as a the format.
+args is the variadic arguments that will be passed to vformats
+```
+<br> <br>
