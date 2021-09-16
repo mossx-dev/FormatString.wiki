@@ -58,7 +58,7 @@ When C creates a va_list with character it sets the next bytes to null. Using th
 # vformats
 
 ## Description 
-vformats is the main function in this project. It is what actually detects and replaces the variables in the Strings passed to it. <br>
+vformats is the main function in this project. It is what actually detects the curly sets and replaces the variables in the Strings passed to it. <br>
 All other non-internal functions simply wrap this one. <br>
 
 ## Syntax
