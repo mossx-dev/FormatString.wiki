@@ -17,6 +17,8 @@ Format: The string that specifies which arguments will be replaced in the string
 
 ## Links
 
-### [Functions](https://github.com/mossx-dev/FormatString/wiki/Functions)
+### [Building](Building)
 
-### [How va_lists work](https://github.com/mossx-dev/FormatString/wiki/How-va_lists-work)
+### [Functions](Functions)
+
+### [How va_lists work](How-va_lists-work)
